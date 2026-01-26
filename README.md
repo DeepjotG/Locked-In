@@ -14,3 +14,4 @@
 - **Persistence (JSON):** Keeps track of your profile from subsequent uses and handles VLM output
 - **AI Integration (VLM):** A Visual Language Model can analyze screenshots and determine if the user is distracted, enabling fun pop-ups.
 
+Demo: https://devpost.com/software/locked-in-tzdiho 
